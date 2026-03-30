@@ -30,8 +30,7 @@ I serve as a **Student Assistant** for the Technical Programming (Flutter & Dart
 
 ### 📫 Let's Connect
 - **Email:** dintlemili25@gmail.com  
-- **LinkedIn:** [linkedin.com/in/dintle-mili](https://www.linkedin.com/in/dintle-mili)  
-- **Phone:** 079 568 3284  
+- **Phone/WhatsApp:** 079 568 3284  
 - **Location:** South Africa
 
 ---
