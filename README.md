@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Dintle Mili 👋
 
-<!--
-**Dintle25/Dintle25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Motivated IT graduate** currently completing my **Advanced Diploma in Information Technology** at the Central University of Technology, Bloemfontein.
 
-Here are some ideas to get you started:
+I serve as a **Student Assistant** for the Technical Programming (Flutter & Dart) and Software Engineering modules, where I help students debug code, build mobile apps, and submit assignments. I love breaking down complex technical concepts and creating clean, user-friendly solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+
+**Mobile & Frontend**  
+• Flutter & Dart (UI implementation, debugging, state management)  
+• HTML, CSS, JavaScript  
+• C# (Object-Oriented Programming)
+
+**Backend & Database**  
+• Firebase (Authentication & backend integration)  
+• SQL & MySQL
+
+### 🌱 Interests
+
+• Mobile app development with Flutter  
+• Cybersecurity 
+• Cloud technologies and backend integration 
+• Teaching and mentoring students in programming  
+• Building practical, real-world IT solutions 
+• Problem-solving and continuous learning in software engineering
+
+---
+
+### 📫 Let's Connect
+- **Email:** dintlemili25@gmail.com  
+- **LinkedIn:** [linkedin.com/in/dintle-mili](https://www.linkedin.com/in/dintle-mili)  
+- **Phone:** 079 568 3284  
+- **Location:** South Africa
+
+---
+
+*Currently seeking opportunities as a Junior Developer, or IT Support role. Open to collaboration on student projects!*
