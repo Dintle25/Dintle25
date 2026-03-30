@@ -12,6 +12,7 @@ I serve as a **Student Assistant** for the Technical Programming (Flutter & Dart
 • Flutter & Dart (UI implementation, debugging, state management)  
 • HTML, CSS, JavaScript  
 • C# (Object-Oriented Programming)
+- ASP.NET Core
 
 **Backend & Database**  
 • Firebase (Authentication & backend integration)  
@@ -21,8 +22,7 @@ I serve as a **Student Assistant** for the Technical Programming (Flutter & Dart
 
 • Mobile app development with Flutter  
 • Cybersecurity 
-• Cloud technologies and backend integration 
-• Teaching and mentoring students in programming  
+• Cloud technologies and backend integration   
 • Building practical, real-world IT solutions 
 • Problem-solving and continuous learning in software engineering
 
